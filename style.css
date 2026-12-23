@@ -231,3 +231,85 @@ h1 {
         line-height: 2.3;
     }
 }
+
+/* اصلاح اندازه کارت پستال */
+.scene {
+    min-height: 100vh;
+    justify-content: center;
+    padding: 25px 16px;
+    background-position: center 25%;
+}
+
+.postcard {
+    width: min(620px, calc(100% - 24px));
+    min-height: unset;
+    padding: 22px 28px 18px;
+    transform: rotate(0);
+}
+
+/* محتوای نامه */
+.postcard-top {
+    min-height: 75px;
+}
+
+.letter-content {
+    margin: 10px auto 20px;
+}
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 16px;
+}
+
+.message {
+    font-size: 16px;
+    line-height: 2;
+    min-height: 60px;
+}
+
+.signature {
+    margin-top: 12px;
+}
+
+.stamp {
+    width: 85px;
+    height: 100px;
+}
+
+/* موبایل */
+@media (max-width: 520px) {
+    .scene {
+        min-height: 100svh;
+        padding: 20px 12px;
+        justify-content: flex-end;
+        background-position: center 20%;
+    }
+
+    .postcard {
+        width: 100%;
+        padding: 18px 16px;
+        min-height: unset;
+    }
+
+    .postcard-top {
+        min-height: 70px;
+    }
+
+    .stamp {
+        width: 75px;
+        height: 90px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .message {
+        font-size: 14px;
+        line-height: 2.2;
+    }
+
+    .postcard-footer {
+        font-size: 10px;
+    }
+}
